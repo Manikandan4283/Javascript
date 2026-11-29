@@ -59,7 +59,7 @@ function bankAccount(initialBalance) {
     };
 }
 
-const account = bankAccount(1000);
+const account = bankAccount(1400);
 
 console.log(account.deposit(100));  // 1500
 console.log(account.withdraw(200)); // 1300
