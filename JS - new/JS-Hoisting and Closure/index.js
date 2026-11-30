@@ -151,3 +151,6 @@ function greet2() {
 const newFunction = greet2.bind(user3);
 
 newFunction();
+
+
+console.log('this')
