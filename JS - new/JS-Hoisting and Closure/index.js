@@ -92,3 +92,62 @@ b1();
 // call()
 // apply()
 // bind()
+
+
+//this
+
+const user = {
+    name: "Mani",
+    age: 25,
+
+    greet: function () {
+        console.log("Hello " + this.name);
+    }
+};
+
+user.greet();
+
+//call
+
+const user1 = {
+    name: "Mani"
+};
+
+function greet11(age, city) {
+    console.log(
+        `My name is ${this.name}, age ${age}, city ${city}`
+    );
+}
+
+greet11.call(user1, 25, "Chennai");
+
+
+
+//apply
+
+const user2 = {
+    name: "Mani"
+};
+
+function greet1(age, city) {
+    console.log(
+        `My name is ${this.name}, age ${age}, city ${city}`
+    );
+}
+
+greet1.apply(user2, [25, "Chennai"]);
+
+
+//bind
+
+const user3 = {
+    name: "Mani"
+};
+
+function greet2() {
+    console.log("Hello " + this.name);
+}
+
+const newFunction = greet2.bind(user3);
+
+newFunction();
