@@ -64,3 +64,23 @@ const account = bankAccount(1400);
 console.log(account.deposit(100));  // 1500
 console.log(account.withdraw(200)); // 1300
 console.log(account.getBalance());  // 1300
+
+
+
+function outer() {
+    let x = 10;
+
+    return function () {
+        x += 5;
+        console.log(x);
+    };
+}
+
+const a1 = outer();
+const b1 = outer();
+
+a1();
+a1();
+b1();
+a1();
+b1();
